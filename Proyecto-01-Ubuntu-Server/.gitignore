@@ -1,0 +1,18 @@
+# VS Code
+.vscode/
+
+# Linux
+*.swp
+*~
+
+# Logs
+*.log
+
+# VirtualBox
+*.vdi
+*.vbox
+*.vbox-prev
+
+# System files
+.DS_Store
+Thumbs.db
